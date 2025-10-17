@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Grid and Flexbox Layout</title>
+    <link rel="stylesheet" href="grid.css">
+   
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My Grid and Flexbox Layout Examples</h1>
+            <p>Below are different types of CSS Grid and Flexbox layouts.</p>
+        </header>
+
+        <div class="section">
+            <h2>Flexbox example</h2>
+            <p>Flexbox is used for one-dimensional layouts (rows or columns).</p>
+            <div class="code-example">
+                Items Numbers:
+            </div>
+            <div class="flex-container">
+                <div class="flex-item">Flex Item 1</div>
+                <div class="flex-item">Flex Item 2</div>
+                <div class="flex-item">Flex Item 3</div>
+                <div class="flex-item">Flex Item 4</div>
+                <div class="flex-item">Flex Item 5</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Grid example</h2>
+            <p>CSS Grid is used for two-dimensional layouts (rows and columns)</p>
+            <div class="code-example">
+                Grid example<br>
+                Grid-template-columns<br>
+                
+            </div>
+            <div class="grid-container">
+                <div class="grid-item">Grid item 1</div>
+                <div class="grid-item">Grid item 2</div>
+                <div class="grid-item">Grid item 3</div>
+                <div class="grid-item">Grid item 4</div>
+                <div class="grid-item">Grid item 6</div>
+                <div class="grid-item">Grid item 7</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Card layout</h2>
+            <p>Responsive card layout using grid</p>
+            <div class="code-example">
+                display: grid;<br>
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            </div>
+            <div class="card-container">
+                <div class="card">
+                    <div class="card-img"><img src="./c1.png" alt=""></div>
+                    <div class="card-content">
+                        <h3>Card Title 1</h3>
+                        <p>This is a card content. It is laid out responsively using a grid.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img"><img src="./c2.png" alt=""></div>
+                    <div class="card-content">
+                        <h3>Card Title 2</h3>
+                        <p>This is a card content. It is laid out responsively using a grid.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img"><img src="./c3.jpg" alt=""></div>
+                    <div class="card-content">
+                        <h3>Card Title 3</h3>
+                        <p>This is a card content. It is laid out responsively using a grid.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Magazine layout</h2>
+            <p>Magazine style layout using grids</p>
+            <div class="code-example">
+              Featured Article <br>
+This is the main article that takes up the most space. Using the grid, we can easily control the size of the different sections.
+            </div>
+            <div class="magazine-layout">
+                <div class="featured">
+                    <h3>Featured Article</h3>
+                    <p>This is the main article that takes up the most space. Using the grid, we can easily control the size of the different sections.</p>
+                    <img src="./m2.jpg" alt="">
+                </div>
+                <div class="side-article">
+                    <h3>Side Article 1</h3>
+                    <p>This is a short article.</p>
+                    <img src="./m1.jpg" alt="">
+                </div>
+                <div class="side-article">
+                    <h3>Side Article 2</h3>
+                    <p>This is a short article.</p>
+                    <img src="./m3.jpg" alt="">
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Photo gallery</h2>
+            <p>Photo gallery layout using grids</p>
+            <div class="code-example">
+              Natural Trees Pictures
+            </div>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <div class="gallery-img"> <img src="./1.jpg" alt=""></div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img"> <img src="./2.jpg" alt=""></div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img"> <img src="./3.jpg" alt=""></div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img"> <img src="./4.jpg" alt=""></div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img"> <img src="./5.jpg" alt=""></div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img"> <img src="./6.jpg" alt=""></div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img">
+                        <img src="./7.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
